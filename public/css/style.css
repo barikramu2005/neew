@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.top-header {
+    background: purple;
+    color: white;
+    padding: 10px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo-section img {
+    width: 80px;
+    margin-right: 15px;
+}
+
+.college-name h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.college-name p {
+    margin: 2px 0;
+    font-size: 14px;
+}
+
+.navbar {
+    background: #6a1b9a;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar ul li {
+    padding: 15px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.slider {
+    position: relative;
+    height: 400px;
+}
+
+.slider img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    font-size: 30px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #eee;
+}
